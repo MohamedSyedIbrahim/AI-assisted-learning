@@ -1,0 +1,94 @@
+# AI Assisted Learning Program
+# Student Learning Helper using Python
+
+def show_menu():
+    print("\n===== AI Assisted Learning System =====")
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+    print("5. General Knowledge Quiz")
+    print("6. Exit")
+
+
+def addition():
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+    print("Result =", a + b)
+
+
+def subtraction():
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+    print("Result =", a - b)
+
+
+def multiplication():
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+    print("Result =", a * b)
+
+
+def division():
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+
+    if b != 0:
+        print("Result =", a / b)
+    else:
+        print("Division by zero is not possible")
+
+
+def quiz():
+    score = 0
+
+    q1 = input("1. What is the capital of India? ")
+    if q1.lower() == "delhi":
+        print("Correct Answer")
+        score += 1
+    else:
+        print("Wrong Answer")
+
+    q2 = input("2. Who developed Python language? ")
+    if q2.lower() == "guido van rossum":
+        print("Correct Answer")
+        score += 1
+    else:
+        print("Wrong Answer")
+
+    q3 = input("3. What is 5 + 5 ? ")
+    if q3 == "10":
+        print("Correct Answer")
+        score += 1
+    else:
+        print("Wrong Answer")
+
+    print("Your Quiz Score =", score, "/ 3")
+
+
+while True:
+    show_menu()
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        addition()
+
+    elif choice == "2":
+        subtraction()
+
+    elif choice == "3":
+        multiplication()
+
+    elif choice == "4":
+        division()
+
+    elif choice == "5":
+        quiz()
+
+    elif choice == "6":
+        print("Thank You for Using AI Assisted Learning System")
+        break
+
+    else:
+        print("Invalid Choice")
